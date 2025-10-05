@@ -1,6 +1,12 @@
-#include <stdio.h>
+#include <iostream>
 
-int main(void) {
-    printf("Hello, World!\n");
-    return 0;
+int Policz(int a, int b){
+    return a+b;
 }
+int main() {
+
+std::cout << "hello world!\n";
+
+
+}
+
